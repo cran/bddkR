@@ -1,0 +1,8 @@
+7f4cecd19587a0dbbb93e2de43d4b406 *DESCRIPTION
+15d36e3ecf0942c7dae60bb0fe1ddcb8 *LICENSE
+dc21c19f0d6968ee25d441b2cf46017d *NAMESPACE
+c8eda135421b440ff0ea9496cf9cd556 *NEWS.md
+5e18b597afd2263f6259a61e025d9929 *R/fetch_data.R
+37ce86fb756db39b2bf5904510362fe2 *man/fetch_data.Rd
+62c2f19a6917e46fb3af90cd99de0095 *tests/testthat.R
+2a71d8f3fff1645118d9d691e21a3888 *tests/testthat/test-fetch_data.R
